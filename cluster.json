@@ -1,0 +1,9 @@
+{
+  "parallel": 2,
+  "targets": ["a","b","c","d"],
+  "groups": {
+    "orders": ["a","c","e"],
+    "billing": ["c","d","f"],
+    "search": ["b","d","g"]
+  }
+}
